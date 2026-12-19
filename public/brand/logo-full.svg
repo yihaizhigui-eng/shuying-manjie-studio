@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 160" fill="none" role="img" aria-label="述影漫界">
+  <title>述影漫界</title>
+  <defs>
+    <linearGradient id="mjf-stroke" x1="8" y1="16" x2="148" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AB8FF"/>
+      <stop offset="0.48" stop-color="#7C4DFF"/>
+      <stop offset="1" stop-color="#24FFE9"/>
+    </linearGradient>
+    <linearGradient id="mjf-fill" x1="32" y1="24" x2="136" y2="136" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B3A7A"/>
+      <stop offset="0.55" stop-color="#2A1570"/>
+      <stop offset="1" stop-color="#0B1228"/>
+    </linearGradient>
+    <linearGradient id="mjf-sky" x1="52" y1="48" x2="132" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7EC8FF"/>
+      <stop offset="1" stop-color="#3D5BFF"/>
+    </linearGradient>
+    <linearGradient id="mjf-word" x1="176" y1="48" x2="540" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FAFF"/>
+      <stop offset="0.72" stop-color="#E8ECFF"/>
+      <stop offset="1" stop-color="#24FFE9"/>
+    </linearGradient>
+    <linearGradient id="mjf-swoosh" x1="180" y1="128" x2="520" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C4DFF" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#7AB8FF"/>
+      <stop offset="1" stop-color="#24FFE9"/>
+    </linearGradient>
+    <clipPath id="mjf-bubble-clip">
+      <path d="M42 36h76c16.6 0 30 13.4 30 30v32c0 16.6-13.4 30-30 30H62c-9.4 0-17.8 2.8-24.4 7.5L28 142V96C28 62 40 36 42 36Z"/>
+    </clipPath>
+  </defs>
+
+  <g transform="translate(4,4)">
+    <g stroke="url(#mjf-stroke)" stroke-width="1.8" stroke-linecap="round" opacity="0.85">
+      <path d="M6 68h12M4 80h16M8 92h10"/>
+      <circle cx="4" cy="68" r="2.4" fill="#24FFE9" stroke="none"/>
+      <circle cx="4" cy="80" r="2.4" fill="#7AB8FF" stroke="none"/>
+      <circle cx="8" cy="92" r="2.4" fill="#7C4DFF" stroke="none"/>
+    </g>
+
+    <path d="M42 32h76c18 0 32 14 32 32v32c0 18-14 32-32 32H62c-9.6 0-18.2 3-25 8L24 146V96C24 60 38 32 42 32Z" fill="url(#mjf-fill)" stroke="url(#mjf-stroke)" stroke-width="3.2"/>
+
+    <g clip-path="url(#mjf-bubble-clip)">
+      <rect x="58" y="40" width="86" height="86" fill="url(#mjf-sky)" opacity="0.55"/>
+      <path d="M64 112h80v22H64Z" fill="#0A1024" opacity="0.55"/>
+      <path d="M72 112V94h7v18h9V86h8v26h10V96h7v16h12V82h9v30" fill="#E8F3FF" opacity="0.88"/>
+      <circle cx="128" cy="54" r="8" fill="#F8FFC0" opacity="0.85"/>
+    </g>
+
+    <circle cx="86" cy="90" r="18" fill="#041018" fill-opacity="0.42" stroke="#24FFE9" stroke-width="1.5"/>
+    <path d="M80 80.5v19l17-9.5-17-9.5Z" fill="#24FFE9"/>
+
+    <g transform="rotate(-18 52 34)">
+      <rect x="22" y="26" width="60" height="22" rx="3.2" fill="#0B0D12" stroke="#F4F7FF" stroke-width="1.6"/>
+      <rect x="22" y="12" width="60" height="16" rx="2.8" fill="#0B0D12" stroke="#F4F7FF" stroke-width="1.6"/>
+      <g transform="rotate(-12 52 20)">
+        <path d="M24 12h9l3.4 16H27z" fill="#F4F7FF"/>
+        <path d="M38 12h9l3.4 16H41z" fill="#111318"/>
+        <path d="M52 12h9l3.4 16H55z" fill="#F4F7FF"/>
+        <path d="M66 12h9l3.4 16H69z" fill="#111318"/>
+      </g>
+      <circle cx="32" cy="37" r="1.8" fill="#24FFE9"/>
+      <circle cx="72" cy="37" r="1.8" fill="#24FFE9"/>
+    </g>
+  </g>
+
+  <text
+    x="176"
+    y="102"
+    fill="url(#mjf-word)"
+    font-family="'Space Grotesk', 'PingFang SC', 'Microsoft YaHei', sans-serif"
+    font-size="64"
+    font-weight="700"
+    letter-spacing="4"
+  >述影漫界</text>
+  <!-- film sprockets on 影 -->
+  <g fill="#24FFE9" opacity="0.9">
+    <rect x="268" y="48" width="3.2" height="8" rx="1"/>
+    <rect x="268" y="96" width="3.2" height="8" rx="1"/>
+    <rect x="336" y="48" width="3.2" height="8" rx="1"/>
+    <rect x="336" y="96" width="3.2" height="8" rx="1"/>
+  </g>
+  <path d="M180 124c48 14 180 16 340 0" stroke="url(#mjf-swoosh)" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
